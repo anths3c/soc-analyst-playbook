@@ -1,6 +1,6 @@
 # 06 · Switching, routing y gateway
 
-**Antes de leer** · ¿Cómo elige Linux una interfaz cuando tiene dos adaptadores?
+¿Cómo elige Linux una interfaz cuando tiene dos adaptadores?
 
 Un **switch** aprende qué MAC de origen ve en cada puerto dentro de una VLAN. Cuando conoce el puerto de destino, reenvía allí la trama. Si desconoce una MAC unicast, normalmente difunde la trama por los demás puertos habilitados de esa VLAN.
 
@@ -8,7 +8,7 @@ Un **router** consulta la IP de destino y busca la ruta coincidente más especí
 
 ## Cómo leer una tabla de rutas
 
-Ejemplo ilustrativo inspirado en Anthwatch. Comprueba siempre los datos actuales.
+Ejemplo ilustrativo inspirado en Anthwatch. Las concesiones pueden variar.
 
 ```text
 default via 10.0.2.2 dev enp0s3
@@ -26,9 +26,9 @@ El segundo comando consulta la decisión local de encaminamiento. No comprueba p
 
 **En el SOC.** Si Wireshark está escuchando en el adaptador equivocado, una conexión válida puede quedar fuera de la captura.
 
-## Repaso sin apuntes
+## Pregunta de entrevista
 
-Según la tabla, ¿dónde capturarías tráfico dirigido al manager .103? ¿Cómo justificarías tu elección?
+En la tabla del ejemplo, ¿qué interfaz permite observar el tráfico hacia el manager .103? ¿Por qué?
 
 [Referencia técnica · RFC 1812](https://www.rfc-editor.org/rfc/rfc1812.html)
 

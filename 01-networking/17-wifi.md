@@ -1,6 +1,6 @@
 # 17 · Wi-Fi y seguridad inalámbrica
 
-**Antes de leer** · ¿Qué pasos separan conectarse al Wi-Fi de poder abrir una web?
+¿Qué pasos separan asociarse al Wi-Fi de poder abrir una web?
 
 Wi-Fi utiliza radio para transportar tramas en una red local. Un **punto de acceso** conecta estaciones inalámbricas con la infraestructura. El **SSID** es el nombre de la red. El **BSSID** identifica un conjunto de servicio concreto y suele corresponder a una dirección MAC de la radio que lo anuncia. Varios puntos de acceso pueden compartir SSID.
 
@@ -15,13 +15,13 @@ WPA2-Personal suele emplear una clave compartida. WPA3-Personal utiliza SAE. En 
 
 ## Evidencias disponibles
 
-Un cambio de BSSID puede deberse al roaming entre puntos de acceso. Para valorar un punto de acceso desconocido, contrasta el inventario autorizado, la ubicación, la seguridad anunciada y los logs del controlador. El SSID es un nombre que puede repetirse.
+Un cambio de BSSID puede deberse al roaming entre puntos de acceso. Para valorar un punto de acceso desconocido, conviene contrastar el inventario autorizado, la ubicación, la seguridad anunciada y los logs del controlador. El SSID es un nombre que puede repetirse.
 
 Una captura de la tarjeta Ethernet virtual de Ubuntu en Anthwatch normalmente mostrará tramas Ethernet. Para observar tramas de gestión 802.11 se necesita una fuente de captura inalámbrica adecuada o una muestra educativa.
 
-## Repaso sin apuntes
+## Pregunta de entrevista
 
-El dispositivo está asociado al punto de acceso pero carece de IPv4 válida. ¿Qué etapa investigarías primero?
+Un equipo se asocia al punto de acceso pero carece de IPv4 válida. ¿Qué etapa conviene revisar primero?
 
 [Referencia técnica · NIST · WLAN](https://csrc.nist.gov/pubs/sp/800/153/final)
 

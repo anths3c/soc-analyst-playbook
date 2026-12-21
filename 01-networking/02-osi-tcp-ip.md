@@ -1,6 +1,6 @@
 # 02 · Modelos OSI y TCP/IP
 
-**Antes de leer** · ¿En qué se diferencian una trama, un paquete y un segmento?
+¿En qué se diferencian una trama, un paquete y un segmento?
 
 Un modelo por capas divide una comunicación en tareas. **OSI** distingue siete capas. El modelo TCP/IP clásico agrupa esas funciones en cuatro. La correspondencia es aproximada.
 
@@ -16,15 +16,15 @@ Un modelo por capas divide una comunicación en tareas. **OSI** distingue siete 
 
 ## Encapsulación
 
-Imagina una petición HTTP sin cifrar sobre TCP y Ethernet. La aplicación genera bytes. TCP los organiza en segmentos y añade puertos y números de secuencia. IP añade direcciones de origen y destino. Ethernet envuelve el paquete en una trama para cruzar el enlace. El receptor interpreta la información en sentido inverso. Una petición puede repartirse entre varios segmentos.
+Ejemplo de una petición HTTP sin cifrar sobre TCP y Ethernet. La aplicación genera bytes. TCP los organiza en segmentos y añade puertos y números de secuencia. IP añade direcciones de origen y destino. Ethernet envuelve el paquete en una trama para cruzar el enlace. El receptor interpreta la información en sentido inverso. Una petición puede repartirse entre varios segmentos.
 
 Al atravesar un router se construye una nueva trama para el siguiente enlace. En un recorrido sin NAT las direcciones IP de los extremos suelen mantenerse. El TTL de IPv4 disminuye con cada router.
 
 **Aplicación SOC.** Si el navegador recibe un HTTP 403, algún componente HTTP ha respondido. La investigación puede empezar por quién emitió esa respuesta, por ejemplo un proxy o la aplicación.
 
-## Repaso sin apuntes
+## Pregunta de entrevista
 
-¿Qué parte del intercambio conoces si solo ves una trama Ethernet sin poder interpretar su contenido?
+¿Qué se puede afirmar de una trama si solo está disponible la cabecera Ethernet?
 
 [Referencia técnica · RFC 1122](https://www.rfc-editor.org/rfc/rfc1122.html)
 

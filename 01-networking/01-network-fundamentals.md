@@ -1,6 +1,6 @@
 # 01 · Qué es una red y qué es un protocolo
 
-**Antes de leer** · ¿Pueden dos máquinas comunicarse sin tener Internet?
+¿Pueden dos máquinas comunicarse sin tener Internet?
 
 Una **red** conecta equipos para intercambiar información. Una LAN cubre un entorno local, como una oficina. Una WAN conecta redes a mayor distancia. Internet es una red de redes. Una red también puede ser enteramente virtual.
 
@@ -14,7 +14,7 @@ Un **protocolo** define el formato de los mensajes, su significado y las reglas 
 | Servidor | Programa que presta un servicio, o el equipo que lo aloja | sshd |
 | Paquete | Unidad de información que la capa IP transporta entre extremos | Una petición ICMP Echo |
 
-## Tu laboratorio
+## Red de Anthwatch
 
 La [arquitectura documentada de Anthwatch](https://github.com/anths3c/anthwatch-soc-lab/blob/main/docs/arquitectura/red-del-laboratorio.md) distingue dos interfaces por VM. La NAT permite la salida habitual a Internet y la de solo anfitrión conecta el laboratorio. Las concesiones DHCP pueden cambiar.
 
@@ -28,9 +28,9 @@ Cuando el cliente abre SSH contra el servidor y el agente comunica el evento a W
 
 En Ubuntu, `ip -br address` muestra interfaces y direcciones. En Windows, `ipconfig /all` permite consultar la configuración de los adaptadores.
 
-## Repaso sin apuntes
+## Pregunta de entrevista
 
-Si falla Internet en el portátil, ¿qué comunicación entre las tres VM intentarías comprobar primero y por qué?
+Si el portátil pierde Internet, ¿qué intercambio entre las VM seguiría siendo posible y de qué depende?
 
 [Referencia técnica · RFC 1122](https://www.rfc-editor.org/rfc/rfc1122.html)
 

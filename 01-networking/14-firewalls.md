@@ -1,6 +1,6 @@
 # 14 · Firewalls, estado y registros
 
-**Antes de leer** · ¿Qué significa exactamente que una conexión figure como permitida?
+¿Qué significa exactamente que una conexión figure como permitida?
 
 Un **firewall** aplica políticas al tráfico que atraviesa un punto de control. Puede ejecutarse en un equipo o entre redes. Una regla puede valorar interfaz, sentido, direcciones, protocolo, puertos y estado. Algunos productos también reconocen aplicaciones e identidades.
 
@@ -23,9 +23,9 @@ action=allow proto=tcp src=192.168.56.101 dst=192.168.56.102 dpt=22
 
 Registro sintético. Se conoce la decisión del dispositivo. Faltan, entre otros datos, la respuesta del destino y el resultado de la autenticación. Para conocerlos habría que revisar tráfico de retorno y eventos de sshd.
 
-## Repaso sin apuntes
+## Pregunta de entrevista
 
-Si se ven varios SYN sin respuesta, ¿qué dos explicaciones contrastarías antes de culpar al firewall?
+¿Qué dos hipótesis pueden explicar varios SYN sin respuesta visible?
 
 [Referencia técnica · NIST · Firewalls](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-41r1.pdf)
 

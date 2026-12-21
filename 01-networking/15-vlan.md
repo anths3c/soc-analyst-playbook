@@ -1,6 +1,6 @@
 # 15 · VLAN y segmentación
 
-**Antes de leer** · ¿Pueden dos equipos conectados al mismo switch pertenecer a redes separadas?
+¿Pueden dos equipos conectados al mismo switch pertenecer a redes separadas?
 
 Una **VLAN** separa dominios de broadcast en una infraestructura de capa 2. Una petición ARP se difunde dentro de su VLAN. Una subred IP define un conjunto de direcciones de capa 3. Es habitual asignar una subred a cada VLAN, aunque se trata de conceptos distintos.
 
@@ -16,11 +16,11 @@ Un puerto **access** suele conectar un equipo a una VLAN y entregar tramas sin e
 
 Este ejemplo es independiente de la red documentada de Anthwatch. Para comunicar VLAN diferentes normalmente se necesita un router o un switch de capa 3. Las políticas de acceso determinan qué servicios se permiten entre ellas.
 
-**En el SOC.** Comprueba las zonas de origen y destino, el servicio y la regla aplicada. Una comunicación entre segmentos puede estar autorizada. El identificador de VLAN puede faltar en una captura de un puerto access aunque la red esté segmentada.
+**En el SOC.** Interesan las zonas de origen y destino, el servicio y la regla aplicada. Una comunicación entre segmentos puede estar autorizada. El identificador de VLAN puede faltar en una captura de un puerto access aunque la red esté segmentada.
 
-## Repaso sin apuntes
+## Pregunta de entrevista
 
-¿Cómo averiguarías si una conexión desde Pruebas hacia Administración estaba autorizada?
+¿Cómo se comprueba si el tráfico desde Pruebas a Administración estaba autorizado?
 
 [Referencia técnica · IEEE · VLAN](https://www.ieee802.org/1/pages/802.1Q.html)
 

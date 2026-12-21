@@ -1,6 +1,6 @@
 # 09 · DNS y resolución de nombres
 
-**Antes de leer** · ¿Cómo pasa el navegador de un nombre a una dirección IP?
+¿Cómo pasa el navegador de un nombre a una dirección IP?
 
 **DNS** es una base de datos distribuida y jerárquica. Un nombre puede tener varias direcciones y una IP puede alojar muchos nombres. El navegador o sistema consulta primero sus mecanismos locales de resolución. Cuando necesita una respuesta DNS, suele preguntar a un resolvedor recursivo.
 
@@ -19,13 +19,13 @@ Si falta la respuesta en caché, el resolvedor puede consultar un servidor raíz
 
 ## Lectura SOC
 
-Un proceso malicioso puede consultar muchos nombres generados automáticamente. Una ráfaga de NXDOMAIN también puede proceder de una aplicación mal configurada. Compara los nombres, la frecuencia, los equipos afectados y el proceso que realiza las consultas.
+Un proceso malicioso puede consultar muchos nombres generados automáticamente. Una ráfaga de NXDOMAIN también puede proceder de una aplicación mal configurada. Conviene comparar los nombres, la frecuencia, los equipos afectados y el proceso que realiza las consultas.
 
-Con `resolvectl query example.org` en Ubuntu con systemd-resolved o `Resolve-DnsName example.org` en PowerShell puedes consultar un nombre de ejemplo. Una caché local o DNS cifrado pueden explicar que falte tráfico visible en el puerto 53.
+Con `resolvectl query example.org` en Ubuntu con systemd-resolved o `Resolve-DnsName example.org` en PowerShell se puede consultar un nombre de ejemplo. Una caché local o DNS cifrado pueden explicar que falte tráfico visible en el puerto 53.
 
-## Repaso sin apuntes
+## Pregunta de entrevista
 
-¿Demuestra una consulta DNS que alguien visitó una página? ¿Qué evidencia buscarías a continuación?
+¿Qué evidencia adicional a una consulta DNS permitiría investigar una visita a una web?
 
 [Referencia técnica · RFC 1035](https://www.rfc-editor.org/rfc/rfc1035.html)
 

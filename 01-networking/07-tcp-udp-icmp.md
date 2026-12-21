@@ -1,6 +1,6 @@
 # 07 · TCP, UDP e ICMP
 
-**Antes de leer** · Si un servidor responde a ping, ¿qué sabes de su servicio SSH?
+Si un servidor responde a ping, ¿qué se sabe de su servicio SSH?
 
 **TCP** proporciona un flujo ordenado de bytes. Usa números de secuencia para situarlos, confirmaciones para saber qué se ha recibido y retransmisiones cuando detecta pérdidas. Una conexión típica empieza con el three-way handshake.
 
@@ -18,9 +18,9 @@ A partir de ahí el protocolo de aplicación puede intercambiar datos. FIN permi
 
 En el [caso 001 de Anthwatch](https://github.com/anths3c/anthwatch-soc-lab/blob/main/docs/casos/001-autenticacion-ssh.md), los registros de sshd permiten estudiar la autenticación. La captura del handshake por sí sola solo informa del establecimiento TCP.
 
-## Repaso sin apuntes
+## Pregunta de entrevista
 
-Ves SYN, SYN/ACK y ACK hacia TCP 22. ¿Qué fuente consultarías para decidir si entró una cuenta concreta?
+Después de SYN, SYN/ACK y ACK hacia TCP 22, ¿qué fuente permite investigar el acceso de una cuenta concreta?
 
 [Referencia técnica · RFC 9293](https://www.rfc-editor.org/rfc/rfc9293.html)
 

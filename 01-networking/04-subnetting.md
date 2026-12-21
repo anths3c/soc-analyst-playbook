@@ -1,6 +1,6 @@
 # 04 · Subredes, máscaras y CIDR
 
-**Antes de leer** · ¿Cómo sabes si dos direcciones pertenecen a la misma subred?
+¿Cómo se determina si dos direcciones pertenecen a la misma subred?
 
 Un bit vale 0 o 1. Un octeto reúne ocho bits cuyos pesos son 128, 64, 32, 16, 8, 4, 2 y 1. Por ejemplo, 192 se escribe `11000000` porque suma 128 y 64.
 
@@ -23,11 +23,21 @@ Para `192.168.10.77/26` quedan seis bits. Cada bloque contiene 64 direcciones. L
 - Primer y último host · 192.168.10.65 y 192.168.10.126
 - Broadcast · 192.168.10.127
 
-En un SOC, filtrar por /24 en lugar de /26 podría incluir equipos de otras tres subredes. Comprueba el prefijo real antes de definir el alcance.
+En un SOC, filtrar por /24 en lugar de /26 podría incluir equipos de otras tres subredes. Conviene verificar el prefijo real antes de definir el alcance.
 
-## Repaso sin apuntes
+## Práctica con distintos prefijos
 
-Para 192.168.56.101/27, calcula red, broadcast y rango de hosts. ¿Pertenecería .130 al mismo bloque?
+Para cada host, calcular máscara, red, broadcast, primer y último host y número de direcciones utilizables. Después decidir si la IP de contraste está en el mismo bloque. Hay que justificar en qué octeto cae el límite del prefijo.
+
+| Host | IP de contraste |
+| --- | --- |
+| 10.37.201.45/16 | 10.38.0.1 |
+| 172.16.19.87/22 | 172.16.16.250 |
+| 192.168.56.110/28 | 192.168.56.112 |
+
+## Pregunta de entrevista
+
+¿Qué red, broadcast y rango de hosts corresponden a 192.168.56.101/27? ¿El mismo bloque incluye .130?
 
 [Referencia técnica · RFC 4632](https://www.rfc-editor.org/rfc/rfc4632.html)
 

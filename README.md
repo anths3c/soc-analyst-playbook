@@ -4,11 +4,11 @@ Apuntes de [Anthony Zamora · anths3c](https://github.com/anths3c) para preparar
 
 ## Apuntes de teoría
 
-[Networking · 18 temas en seis sesiones](01-networking/README.md). Empieza por redes y protocolos. Cada tema incluye una pregunta inicial y otra para repasar sin apuntes.
+[Networking · 18 temas](01-networking/README.md) · [Detección en red](01-networking/deteccion-en-red.md) · [Capturas de laboratorio](01-networking/capturas.md)
 
-| Bloque | Apuntes | Qué aprenderás |
+| Bloque | Apuntes | Contenido |
 | --- | --- | --- |
-| 01 | [Fundamentos de redes](01-networking/README.md) | Qué ocurre cuando abres una web y qué parte ve cada dispositivo |
+| 01 | [Fundamentos de redes](01-networking/README.md) | Qué ocurre al abrir una web y qué parte ve cada dispositivo |
 | 02 | [Linux, Windows y Active Directory](02-sistemas/sistemas-e-identidades.md) | Cómo se relacionan una cuenta, una sesión y un proceso |
 | 03 | [Fundamentos de seguridad](03-seguridad/fundamentos.md) | Qué se protege, de qué amenaza y mediante qué controles |
 | 04 | [SIEM y análisis de logs](04-siem/logs-y-correlacion.md) | Cómo una acción acaba convirtiéndose en una alerta |

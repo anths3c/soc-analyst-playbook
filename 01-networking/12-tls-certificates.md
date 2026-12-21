@@ -1,6 +1,6 @@
 # 12 · TLS y certificados
 
-**Antes de leer** · ¿Qué garantiza que el navegador acepte el certificado de una web?
+¿Qué garantiza que el navegador acepte el certificado de una web?
 
 **TLS** protege una comunicación frente a la lectura y modificación del contenido en tránsito y permite autenticar al servidor en el uso web habitual. HTTP define los mensajes de la aplicación y TLS protege su intercambio.
 
@@ -17,11 +17,11 @@ Un **certificado** vincula una clave pública con nombres u otras identidades. U
 
 Una captura suele revelar las IP, los puertos, los tiempos y los tamaños. El nombre solicitado puede aparecer en SNI si el ClientHello lo expone. En TLS 1.3 el certificado del servidor se transmite cifrado después del ServerHello en el intercambio habitual.
 
-Un sitio de phishing puede tener un certificado válido para su propio dominio. Examina el nombre real y su relación con el servicio esperado.
+Un sitio de phishing puede tener un certificado válido para su propio dominio. Conviene comprobar el nombre real y su relación con el servicio esperado.
 
-## Repaso sin apuntes
+## Pregunta de entrevista
 
-El certificado es válido para pagos.example.org y el usuario esperaba otro dominio. ¿Qué conclusión permite el certificado y qué duda queda abierta?
+¿Qué demuestra un certificado válido para pagos.example.org si se esperaba otro dominio?
 
 [Referencia técnica · RFC 8446](https://www.rfc-editor.org/rfc/rfc8446.html)
 

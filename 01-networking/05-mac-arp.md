@@ -1,6 +1,6 @@
 # 05 · MAC, ARP y vecinos
 
-**Antes de leer** · Cuando envías datos a otra red, ¿qué MAC necesita tu equipo?
+¿Qué MAC necesita un host para enviar datos a otra red?
 
 Una **MAC** es una dirección de enlace, habitualmente de 48 bits en Ethernet. Se representa en hexadecimal, por ejemplo `02:00:00:00:00:01`. Puede configurarse o cambiar. Su alcance y valor como evidencia dependen del segmento observado.
 
@@ -14,13 +14,13 @@ Para un destino directamente conectado se busca habitualmente la MAC del propio 
 
 ## Mirada defensiva
 
-Si cambia la MAC que corresponde al gateway, cabe investigar una posible suplantación ARP. También puede haberse sustituido el router o activado un equipo redundante. Contrasta la hora con el inventario y los cambios de red.
+Si cambia la MAC que corresponde al gateway, cabe investigar una posible suplantación ARP. También puede haberse sustituido el router o activado un equipo redundante. Conviene contrastar la hora con el inventario y los cambios de red.
 
-Consulta `ip neigh show` en Linux o `Get-NetNeighbor` en PowerShell. Una entrada en caché puede ser antigua. Una captura que empieza con la caché ya poblada puede carecer de ARP.
+Comandos de consulta · `ip neigh show` en Linux o `Get-NetNeighbor` en PowerShell. Una entrada en caché puede ser antigua. Una captura que empieza con la caché ya poblada puede carecer de ARP.
 
-## Repaso sin apuntes
+## Pregunta de entrevista
 
-¿Por qué podrías ver la misma MAC de destino en tramas dirigidas a dos IP públicas distintas?
+¿Por qué dos destinos IP distintos pueden compartir la misma MAC de siguiente salto?
 
 [Referencia técnica · RFC 826](https://www.rfc-editor.org/rfc/rfc826.html)
 

@@ -1,4 +1,4 @@
-# 01 · Fundamentos de redes
+# 00 · Resumen de Networking
 
 [Los 18 temas de redes](README.md) · [Progreso](../ROADMAP.md) · [Prácticas](../PRACTICAS.md)
 
@@ -48,9 +48,9 @@ Un **puerto** es un número que usa el transporte para entregar datos al servici
 
 Un registro de firewall que permite TCP hacia el puerto 443 acredita una decisión del firewall. Para saber si se descargó un fichero habría que consultar otras fuentes, como el proxy o el navegador.
 
-## Para continuar
+## Índice rápido
 
-Lee [Origen y destino de un paquete IPv4](01-origen-y-destino.md). Después consulta la [topología de Anthwatch](https://github.com/anths3c/anthwatch-soc-lab/blob/main/docs/arquitectura/red-del-laboratorio.md) y localiza las interfaces virtuales.
+[Origen y destino IPv4](03-ipv4-ipv6.md#origen-y-destino) · [Detección en red](deteccion-en-red.md) · [Capturas](capturas.md)
 
 ## Referencias
 

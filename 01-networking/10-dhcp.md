@@ -1,6 +1,6 @@
 # 10 · DHCP y concesiones de red
 
-**Antes de leer** · ¿Por qué puede cambiar la IP de una VM sin que nadie edite su configuración?
+¿Por qué puede cambiar la IP de una VM sin que nadie edite su configuración?
 
 **DHCP** permite recibir parámetros de red automáticamente. DHCPv4 puede proporcionar dirección IPv4, máscara, router predeterminado y servidores DNS. Cada interfaz puede recibir parámetros diferentes. La **concesión** o lease autoriza el uso de una dirección durante un periodo.
 
@@ -17,13 +17,13 @@ Al renovar una concesión puede bastar un intercambio Request y ACK. Un DHCP rel
 
 ## Por qué importa en Anthwatch
 
-La red vboxnet0 tiene DHCP habilitado según su documentación. Si una alerta antigua cita 192.168.56.101, la asignación de hoy no basta para atribuir aquel evento. Busca la concesión que cubría la hora exacta y contrástala con el identificador de cliente, la MAC y el inventario del agente.
+La red vboxnet0 tiene DHCP habilitado según su documentación. Si una alerta antigua cita 192.168.56.101, la asignación de hoy no basta para atribuir aquel evento. Hay que contrastar la concesión vigente a esa hora con el identificador de cliente, la MAC y el inventario del agente.
 
-Un servidor DHCP no autorizado podría anunciar parámetros inesperados. Si cambian el DNS o la puerta de enlace, compara las ofertas con la configuración aprobada antes de clasificar el evento.
+Un servidor DHCP no autorizado podría anunciar parámetros inesperados. Si cambian el DNS o la puerta de enlace, conviene comparar las ofertas con la configuración aprobada antes de clasificar el evento.
 
-## Repaso sin apuntes
+## Pregunta de entrevista
 
-¿Qué datos guardarías hoy para poder atribuir una IP dinámica en una investigación dentro de un mes?
+¿Qué datos hacen falta para relacionar una IP dinámica con un equipo un mes después?
 
 [Referencia técnica · RFC 2131](https://www.rfc-editor.org/rfc/rfc2131.html)
 

@@ -4,11 +4,13 @@
 
 Estas tareas están pendientes. Los casos existentes se consultan en Anthwatch. Las nuevas pruebas del laboratorio se documentarán allí y se enlazarán desde el capítulo correspondiente cuando estén verificadas. Para las muestras externas se indicará su procedencia. No publicar datos personales, secretos ni registros de terceros sin anonimizar.
 
-## 01 · [Fundamentos de redes](01-networking/00-fundamentos.md)
+## 01 · [Redes](01-networking/README.md)
 
-Captura breve de una consulta DNS desde el cliente de Anthwatch. Identifica extremos y protocolo. Guarda solo las filas necesarias, el filtro y la hora.
+1. [ICMP](01-networking/capturas.md#icmp) · Emparejar solicitudes y respuestas entre las dos VM.
+2. [DNS](01-networking/capturas.md#dns) · Relacionar consulta, respuesta y TTL.
+3. [SSH](01-networking/capturas.md#ssh) · Separar establecimiento TCP y autenticación.
 
-**Pregunta de repaso** · ¿Qué diferencia hay entre una IP y una MAC?
+La revisión de [patrones de red](01-networking/deteccion-en-red.md) usa como primer ejemplo los registros del caso 004. Las tres capturas siguen pendientes.
 
 ## 02 · [Linux, Windows y Active Directory](02-sistemas/sistemas-e-identidades.md)
 

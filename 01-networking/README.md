@@ -2,7 +2,7 @@
 
 [Inicio](../README.md) · [Roadmap](../ROADMAP.md) · [Resumen del bloque](00-fundamentos.md)
 
-**Cómo estudiar** · Lee una sesión de tres temas. Antes de leer, intenta contestar la primera pregunta. Al acabar, cierra los apuntes y responde a la pregunta de repaso con un ejemplo. Marca qué parte te genera dudas para revisarla juntos.
+**Prioridad de laboratorio** · [ICMP entre cliente y servidor](capturas.md#icmp). Queda pendiente obtener la captura. El análisis se documentará en Anthwatch con un enlace desde aquí.
 
 ## Sesión 1 · Lenguaje y direcciones
 
@@ -40,8 +40,9 @@
 - [17 · Wi-Fi y seguridad inalámbrica](17-wifi.md)
 - [18 · Wireshark y lectura de una captura](18-wireshark.md)
 
-## Objetivo del bloque
+## Investigación y repaso
 
-Explicar cómo viaja una petición, distinguir la conectividad del resultado de la aplicación y justificar una conclusión con datos de una captura. Los ejemplos son didácticos. La práctica ICMP está pendiente de ejecución.
-
-[Ejercicio adicional de IPv4](01-origen-y-destino.md) · [Topología de Anthwatch](https://github.com/anths3c/anthwatch-soc-lab/blob/main/docs/arquitectura/red-del-laboratorio.md)
+- [Detección en red](deteccion-en-red.md) · Cinco patrones de actividad, explicaciones alternativas y criterios de escalado. El caso 004 muestra por qué importa distinguir IP y cuenta.
+- [Capturas](capturas.md) · ICMP, DNS y establecimiento TCP de SSH.
+- [Preguntas de entrevista](repaso.md) · Una por tema, con espacio para razonar a partir de evidencias.
+- [Topología de Anthwatch](https://github.com/anths3c/anthwatch-soc-lab/blob/main/docs/arquitectura/red-del-laboratorio.md) · Interfaces y concesiones de referencia.

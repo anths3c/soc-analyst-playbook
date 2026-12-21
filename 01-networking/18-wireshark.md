@@ -1,10 +1,10 @@
 # 18 · Wireshark y lectura de una captura
 
-**Antes de leer** · ¿Cómo separarías una conversación concreta del resto del tráfico?
+¿Qué filtro permite aislar una conversación?
 
 Wireshark permite examinar paquetes capturados en una interfaz o guardados en un archivo PCAP o PCAPNG. La lista superior resume paquetes, el panel de detalles desglosa las capas y el panel de bytes muestra su representación.
 
-Un **filtro de captura** limita lo que se guarda. Un **filtro de visualización** selecciona lo que ves en una captura ya disponible. Si excluyes datos al capturar, cambiar después el filtro de visualización no los recupera.
+Un **filtro de captura** limita lo que se guarda. Un **filtro de visualización** selecciona lo que aparece en una captura ya disponible. Si se excluyen datos al capturar, cambiar después el filtro de visualización no los recupera.
 
 | Filtro de visualización | Qué selecciona |
 | --- | --- |
@@ -16,30 +16,15 @@ Un **filtro de captura** limita lo que se guarda. Un **filtro de visualización*
 | `dns.flags.response == 1` | Respuestas que Wireshark decodifica como DNS |
 | `tcp.stream eq 0` | La conversación TCP numerada como 0 en esa captura |
 
-## Práctica pendiente en Anthwatch
+## Lectura de una captura
 
-**Objetivo** · Documentar una comunicación breve entre cliente y servidor sin instalar otra VM. Solo se necesita que esas dos máquinas estén encendidas. Usa exclusivamente tu red de laboratorio.
+Primero identifico la interfaz, el periodo y el filtro de captura. Después separo los dos sentidos del intercambio. Si falta una respuesta, reviso el punto de observación y los paquetes descartados antes de interpretar el silencio.
 
-1. Comprueba en ambas VM las direcciones con `ip -br address`. Si han cambiado, adapta los valores del ejercicio.
-2. En el cliente consulta `ip route get 192.168.56.102`. Anota interfaz y dirección de origen.
-3. Si tcpdump está disponible, abre una terminal del cliente y ejecuta el primer comando. En otra terminal del mismo cliente ejecuta el segundo. Detén la captura con Ctrl+C al terminar, incluso si hay menos de cuatro paquetes.
+[Prácticas de ICMP, DNS y SSH](capturas.md) · [Detección en red](deteccion-en-red.md)
 
-```bash
-sudo tcpdump -ni enp0s8 -s 96 -c 4 -w /tmp/anthwatch-icmp.pcap 'icmp and host 192.168.56.102'
-```
+## Pregunta de entrevista
 
-```bash
-ping -c 2 192.168.56.102
-```
-
-4. Abre el PCAP en Wireshark del anfitrión tras copiarlo por un medio autorizado. También puedes leerlo en Ubuntu con `sudo tcpdump -nn -r /tmp/anthwatch-icmp.pcap`. El límite de 96 bytes puede recortar la carga útil.
-5. Registra hora, origen, destino, tipo ICMP, identificador y secuencia. Si faltan respuestas, documenta lo observado sin inventar el motivo.
-
-Conserva el resultado en Anthwatch tras revisarlo. Bastará con una tabla o una captura anonimizada. Publicar un PCAP completo puede revelar información ajena al ejercicio.
-
-## Repaso sin apuntes
-
-¿Cómo emparejarías cada petición con su respuesta y qué necesitarías después para evaluar el servicio SSH?
+¿Cómo se emparejan las peticiones ICMP con sus respuestas? ¿Qué evidencia falta para evaluar SSH?
 
 [Referencia técnica · Wireshark · Filtros](https://www.wireshark.org/docs/wsug_html_chunked/ChWorkDisplayFilterSection.html)
 

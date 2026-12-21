@@ -1,6 +1,6 @@
 # 08 · Puertos, servicios y conexiones
 
-**Antes de leer** · ¿Cómo distingue el sistema dos conexiones simultáneas al mismo servidor?
+¿Cómo distingue el sistema dos conexiones simultáneas al mismo servidor?
 
 Un puerto es un identificador de 16 bits que emplean protocolos como TCP o UDP. Cada protocolo tiene su propio espacio de puertos. Un cliente suele elegir un puerto local temporal, llamado **efímero**, y conectar al puerto donde escucha el servicio.
 
@@ -23,9 +23,9 @@ En Ubuntu, `ss -lnt` muestra sockets TCP locales en escucha con puertos numéric
 
 El número de puerto es una pista. El proceso propietario y los datos de aplicación ayudan a verificar el servicio real.
 
-## Repaso sin apuntes
+## Pregunta de entrevista
 
-Dos conexiones llegan a TCP 22 desde la misma IP a la vez. ¿Qué campo adicional mirarías para separarlas?
+¿Qué campo distingue dos conexiones simultáneas desde la misma IP hacia el mismo servidor y puerto TCP?
 
 [Referencia técnica · RFC 6335](https://www.rfc-editor.org/rfc/rfc6335.html)
 
