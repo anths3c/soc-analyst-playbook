@@ -2,7 +2,23 @@
 
 Apuntes de [Anthony Zamora · anths3c](https://github.com/anths3c) para preparar un primer puesto como analista SOC N1. El recorrido empieza por redes y termina con tres investigaciones sin guía y una entrevista simulada.
 
-**Punto de partida** · [01. Origen y destino de un paquete IPv4](01-networking/01-origen-y-destino.md) · [Ruta y progreso](ROADMAP.md)
+## Apuntes de teoría
+
+Empieza por [Fundamentos de redes](01-networking/00-fundamentos.md) y continúa con [Origen y destino IPv4](01-networking/01-origen-y-destino.md). Cada capítulo abre con una pregunta de diagnóstico.
+
+| Bloque | Apuntes | Qué aprenderás |
+| --- | --- | --- |
+| 01 | [Fundamentos de redes](01-networking/00-fundamentos.md) | Qué ocurre cuando abres una web y qué parte ve cada dispositivo |
+| 02 | [Linux, Windows y Active Directory](02-sistemas/sistemas-e-identidades.md) | Cómo se relacionan una cuenta, una sesión y un proceso |
+| 03 | [Fundamentos de seguridad](03-seguridad/fundamentos.md) | Qué se protege, de qué amenaza y mediante qué controles |
+| 04 | [SIEM y análisis de logs](04-siem/logs-y-correlacion.md) | Cómo una acción acaba convirtiéndose en una alerta |
+| 05 | [EDR, XDR, IDS e IPS](05-deteccion/endpoint-y-red.md) | Qué ve cada sensor y cuándo puede intervenir |
+| 06 | [Phishing, malware y amenazas](06-amenazas/phishing-y-malware.md) | Cómo distinguir entrega, interacción, ejecución e impacto |
+| 07 | [Cloud Security básico](07-cloud/identidad-y-auditoria.md) | Quién puede actuar sobre un recurso y dónde queda registrado |
+| 08 | [Triaje, investigación y escalado](08-soc/triaje-y-escalado.md) | Cómo convertir una alerta en una decisión defendible |
+| 09 | [Simulaciones y entrevistas SOC N1](09-entrevistas/comunicacion-tecnica.md) | Cómo explicar una investigación y defender sus límites |
+
+[Prácticas pendientes](PRACTICAS.md) · [Ruta y progreso](ROADMAP.md)
 
 ## Cómo estudio un caso
 

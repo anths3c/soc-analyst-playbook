@@ -1,6 +1,6 @@
 # Ruta de aprendizaje · SOC N1
 
-[Inicio](README.md) · [Primer repaso](01-networking/01-origen-y-destino.md)
+[Inicio](README.md) · [Primer repaso](01-networking/00-fundamentos.md)
 
 ## Seguimiento
 
@@ -17,18 +17,19 @@
 
 El objetivo es investigar una alerta de principio a fin, documentar lo comprobado y decidir cuándo escalar. Cada bloque empieza con una pregunta de diagnóstico y termina con una práctica sin guía. Desde el primer ejercicio se separan observaciones, hipótesis y datos pendientes.
 
-| Bloque | Qué repasar | Prueba de aprendizaje |
+| Bloque | Teoría | Objetivo |
 | --- | --- | --- |
-| 01 · Redes | IP pública y privada, IPv4 e IPv6, subredes, MAC, ARP, switch, gateway, OSI, TCP/IP, UDP, ICMP y puertos | Explicar una comunicación en Wireshark |
-| 02 · Seguridad de red | DNS, DHCP, HTTP/S, TLS, NAT, VPN, VLAN, Wi-Fi, firewall y proxy | Contrastar una consulta DNS con el tráfico posterior y un registro de firewall |
-| 03 · Sistemas e identidades | Linux, Bash, auth.log, Windows Event Logs, Sysmon, PowerShell, Active Directory, permisos, IAM, AAA y MFA | Reconstruir un inicio de sesión y localizar la actividad posterior |
-| 04 · Amenazas | Phishing, malware, ransomware, abuso de credenciales, vulnerabilidades, CVE, CVSS, fundamentos de criptografía, IoC e IoA | Analizar un correo y explicar qué indicios justifican investigarlo |
-| 05 · SIEM y registros | Wazuh, logs de aplicaciones, fuentes, zonas horarias, duplicados, correlación y consultas básicas de Sentinel con KQL | Buscar por usuario, equipo, IP y tiempo, y contrastar el resultado con el registro original |
-| 06 · Endpoint y red | EDR, XDR, NDR, IDS/IPS, Defender, procesos padre e hijo, alertas de red | Relacionar un proceso con una conexión y justificar si es esperable |
-| 07 · Cloud y contexto | Identidades, permisos y logs de Azure y AWS, reputación de indicadores, MITRE ATT&CK | Investigar un acceso inusual y explicar qué contexto falta |
-| 08 · Operaciones SOC | Priorización, impacto, SLA, falsos positivos, tickets, preservación de evidencias, respuesta inicial y escalado | Gestionar una cola de alertas y entregar el relevo a otro analista |
+| 01 | [Fundamentos de redes](01-networking/00-fundamentos.md) | Qué ocurre cuando abres una web y qué parte ve cada dispositivo |
+| 02 | [Linux, Windows y Active Directory](02-sistemas/sistemas-e-identidades.md) | Cómo se relacionan una cuenta, una sesión y un proceso |
+| 03 | [Fundamentos de seguridad](03-seguridad/fundamentos.md) | Qué se protege, de qué amenaza y mediante qué controles |
+| 04 | [SIEM y análisis de logs](04-siem/logs-y-correlacion.md) | Cómo una acción acaba convirtiéndose en una alerta |
+| 05 | [EDR, XDR, IDS e IPS](05-deteccion/endpoint-y-red.md) | Qué ve cada sensor y cuándo puede intervenir |
+| 06 | [Phishing, malware y amenazas](06-amenazas/phishing-y-malware.md) | Cómo distinguir entrega, interacción, ejecución e impacto |
+| 07 | [Cloud Security básico](07-cloud/identidad-y-auditoria.md) | Quién puede actuar sobre un recurso y dónde queda registrado |
+| 08 | [Triaje, investigación y escalado](08-soc/triaje-y-escalado.md) | Cómo convertir una alerta en una decisión defendible |
+| 09 | [Simulaciones y entrevistas SOC N1](09-entrevistas/comunicacion-tecnica.md) | Cómo explicar una investigación y defender sus límites |
 
-Para cada amenaza se estudia el comportamiento, la evidencia que deja y una posible explicación legítima. Las prácticas reutilizan Anthwatch y muestras de registros, sin necesidad de mantener otra máquina virtual Windows. Las consultas en Splunk con SPL o Elastic se incorporarán según las ofertas objetivo.
+[Prácticas y preguntas por bloque](PRACTICAS.md). La publicación de los apuntes no acredita haber superado la evaluación. Se utilizarán las máquinas actuales de Anthwatch y muestras de registros para Windows, EDR y cloud. Las consultas en Splunk con SPL y Elastic se ampliarán según las ofertas objetivo.
 
 ## Cuándo dar por terminada la ruta N1
 
