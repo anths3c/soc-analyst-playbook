@@ -1,6 +1,6 @@
 # SOC Analyst Playbook
 
-Apuntes de [Anthony Zamora · anths3c](https://github.com/anths3c) sobre análisis de seguridad, investigación de alertas y creación de detecciones.
+Apuntes de [Anthony Zamora · anths3c](https://github.com/anths3c) para preparar un primer puesto como analista SOC N1. El recorrido empieza por redes y termina con tres investigaciones sin guía y una entrevista simulada.
 
 **Punto de partida** · [01. Origen y destino de un paquete IPv4](01-networking/01-origen-y-destino.md) · [Ruta y progreso](ROADMAP.md)
 
