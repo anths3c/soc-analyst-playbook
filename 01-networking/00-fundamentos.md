@@ -1,6 +1,6 @@
 # 01 · Fundamentos de redes
 
-[Índice](../README.md) · [Progreso](../ROADMAP.md) · [Prácticas](../PRACTICAS.md)
+[Los 18 temas de redes](README.md) · [Progreso](../ROADMAP.md) · [Prácticas](../PRACTICAS.md)
 
 **Antes de leer** · ¿Qué diferencia hay entre una IP y una MAC?
 
@@ -57,4 +57,4 @@ Lee [Origen y destino de un paquete IPv4](01-origen-y-destino.md). Después cons
 - [RFC 1918 · Direcciones privadas](https://www.rfc-editor.org/rfc/rfc1918.html)
 - [RFC 9293 · TCP](https://www.rfc-editor.org/rfc/rfc9293.html)
 
-[Siguiente capítulo · Linux, Windows y Active Directory](../02-sistemas/sistemas-e-identidades.md)
+[Volver a Networking](README.md)

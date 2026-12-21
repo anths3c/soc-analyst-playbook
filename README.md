@@ -4,11 +4,11 @@ Apuntes de [Anthony Zamora · anths3c](https://github.com/anths3c) para preparar
 
 ## Apuntes de teoría
 
-Empieza por [Fundamentos de redes](01-networking/00-fundamentos.md) y continúa con [Origen y destino IPv4](01-networking/01-origen-y-destino.md). Cada capítulo abre con una pregunta de diagnóstico.
+[Networking · 18 temas en seis sesiones](01-networking/README.md). Empieza por redes y protocolos. Cada tema incluye una pregunta inicial y otra para repasar sin apuntes.
 
 | Bloque | Apuntes | Qué aprenderás |
 | --- | --- | --- |
-| 01 | [Fundamentos de redes](01-networking/00-fundamentos.md) | Qué ocurre cuando abres una web y qué parte ve cada dispositivo |
+| 01 | [Fundamentos de redes](01-networking/README.md) | Qué ocurre cuando abres una web y qué parte ve cada dispositivo |
 | 02 | [Linux, Windows y Active Directory](02-sistemas/sistemas-e-identidades.md) | Cómo se relacionan una cuenta, una sesión y un proceso |
 | 03 | [Fundamentos de seguridad](03-seguridad/fundamentos.md) | Qué se protege, de qué amenaza y mediante qué controles |
 | 04 | [SIEM y análisis de logs](04-siem/logs-y-correlacion.md) | Cómo una acción acaba convirtiéndose en una alerta |

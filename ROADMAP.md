@@ -1,12 +1,12 @@
 # Ruta de aprendizaje · SOC N1
 
-[Inicio](README.md) · [Primer repaso](01-networking/00-fundamentos.md)
+[Inicio](README.md) · [Primer repaso](01-networking/README.md)
 
 ## Seguimiento
 
 | Competencia | Estado | Próxima comprobación |
 | --- | --- | --- |
-| Origen y destino IPv4 | En progreso | Interpretar dos paquetes en sentidos opuestos |
+| Redes · conceptos básicos e IPv4 | En progreso | Interpretar dos paquetes en sentidos opuestos |
 | Correlación SSH con Wazuh | Practicado | Explicar los controles del caso 003 sin consultar el informe |
 | Investigación de duplicados | Practicado | Distinguir documentos, alertas y acciones en otro conjunto de datos |
 | Resto de la ruta N1 | Pendiente | Diagnóstico breve antes de cada bloque |
@@ -19,7 +19,7 @@ El objetivo es investigar una alerta de principio a fin, documentar lo comprobad
 
 | Bloque | Teoría | Objetivo |
 | --- | --- | --- |
-| 01 | [Fundamentos de redes](01-networking/00-fundamentos.md) | Qué ocurre cuando abres una web y qué parte ve cada dispositivo |
+| 01 | [Fundamentos de redes](01-networking/README.md) | Qué ocurre cuando abres una web y qué parte ve cada dispositivo |
 | 02 | [Linux, Windows y Active Directory](02-sistemas/sistemas-e-identidades.md) | Cómo se relacionan una cuenta, una sesión y un proceso |
 | 03 | [Fundamentos de seguridad](03-seguridad/fundamentos.md) | Qué se protege, de qué amenaza y mediante qué controles |
 | 04 | [SIEM y análisis de logs](04-siem/logs-y-correlacion.md) | Cómo una acción acaba convirtiéndose en una alerta |
